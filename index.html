@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SŠSE Brno: Nabídka studií</title>
+    <style>
+        /* Moderní tmavý design a plynulé přechody */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+            padding: 50px 20px;
+        }
+
+        .main-wrapper {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        header {
+            text-align: left;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        h1 {
+            color: #38bdf8;
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            font-size: 1.1rem;
+        }
+
+        /* Stylování tabulky */
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin-top: 10px;
+        }
+
+        th {
+            background-color: #0f172a;
+            color: #38bdf8;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            padding: 16px 20px;
+            border-bottom: 2px solid #38bdf8;
+        }
+
+        th:first-child { border-top-left-radius: 8px; }
+        th:last-child { border-top-right-radius: 8px; }
+
+        td {
+            padding: 18px 20px;
+            border-bottom: 1px solid #334155;
+            color: #cbd5e1;
+            font-size: 0.95rem;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:hover td {
+            background-color: #24334d;
+            color: #ffffff;
+            transition: all 0.2s ease-in-out;
+        }
+
+        /* Typy studií jako kompaktní štítky */
+        .label {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .label-maturita { background-color: rgba(56, 189, 248, 0.15); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.3); }
+        .label-lyceum { background-color: rgba(168, 85, 247, 0.15); color: #a855f7; border: 1px solid rgba(168, 85, 247, 0.3); }
+        .label-vyuceni { background-color: rgba(34, 197, 94, 0.15); color: #22c55e; border: 1px solid rgba(34, 197, 94, 0.3); }
+        .label-nastavba { background-color: rgba(234, 179, 8, 0.15); color: #eab308; border: 1px solid rgba(234, 179, 8, 0.3); }
+        .label-dalkove { background-color: rgba(244, 63, 94, 0.15); color: #f43f5e; border: 1px solid rgba(244, 63, 94, 0.3); }
+
+        .time-info {
+            color: #f43f5e;
+            font-weight: bold;
+        }
+
+        /* Responzivita pro mobilní zařízení */
+        @media (max-width: 768px) {
+            body { padding: 15px 5px; }
+            .main-wrapper { padding: 20px 15px; }
+            h1 { font-size: 1.8rem; }
+            th, td { padding: 12px; font-size: 0.85rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="main-wrapper">
+    <header>
+        <h1>SŠSE Brno</h1>
+        <p class="subtitle">Aktuální katalog studijních a učebních programů</p>
+    </header>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Kategorie</th>
+                    <th>Vzdělávací program</th>
+                    <th>Délka</th>
+                    <th>Charakteristika zaměření</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="label label-maturita">Maturitní</span></td>
+                    <td><strong>Mechanik elektrotechnik + Elektromechanik</strong></td>
+                    <td class="time-info">4 roky</td>
+                    <td>Čtyřleté studium zaměřené na řídicí systémy a mikroprocesory, které studentům umožňuje získat výuční list již ve třetím ročníku.</td>
+                </tr>
+                <tr>
+                    <td><span class="label label-maturita">Maturitní</span></td>
+                    <td><strong>Mechanik elektrotechnik + Elektrikář silnoproud</strong></td>
+                    <td class="time-info">4 roky</td>
+                    <td>Obor propojuje teorii silnoproudé elektrotechniky s praktickou maturitou a výučním listem z oblasti moderních elektroinstalací.</td>
+                </tr>
+                <tr>
+                    <td><span class="label label-maturita">Maturitní</span></td>
+                    <td><strong>Mechanik seřizovač + Elektromechanik</strong></td>
+                    <td class="time-info">4 roky</td>
+                    <td>Kombinované studium mechatroniky, které připravuje experty na údržbu a oživování plně automatizovaných výrobních linek.</td>
+                </tr>
+                <tr>
+                    <td><span class="label label-maturita">Maturitní</span></td>
+                    <td><strong>Mechanik seřizovač + Obráběč kovů</strong></td>
+                    <td class="time-info">4 roky</td>
+                    <td>Tento program propojuje pokročilé strojírenství, 3D tisk a dovednosti v oblasti psaní řídicích programů pro CNC techniku.</td>
+                </tr>
+                <tr>
+                    <td><span class="label label-maturita">Maturitní</span></td>
+                    <td><strong>Elektrotechnika (Informační technologie)</strong></td>
+                    <td class="time-info">4 roky</td>
+                    <td>Technicky orientovaný obor kladoucí důraz na správu počítačových sítí, stavbu hardwaru a elektrotechnickou kvalifikaci.</td>
+                </tr>
+
+                <tr>
+                    <td><span class="label label-lyceum">Lyceum</span></td>
+                    <td><strong>Technické lyceum</strong></td>
+                    <td class="time-info">4 roky</td>
+                    <td>Přírodovědný a technický základ určený jako ideální odrazový můstek pro následné vysokoškolské studium inženýrství či IT.</td>
+                </tr>
+
+                <tr>
+                    <td><span class="label label-vyuceni">Učební</span></td>
+                    <td><strong>Strojní mechanik</strong></td>
+                    <td class="time-info">3 roky</td>
+                    <td>Ryze praktická příprava zaměřená na montážní práce, svařování, diagnostiku a opravy průmyslových mechanismů.</td>
+                </tr>
+                <tr>
+                    <td><span class="label label-vyuceni">Učební</span></td>
+                    <td><strong>Nástrojař (CNC obrábění)</strong></td>
+                    <td class="time-info">3 roky</td>
+                    <td>Učební program zaměřený na precizní strojírenskou výrobu lisovacích forem a práci na moderních programovatelných strojích.</td>
+                </tr>
+                <tr>
+                    <td><span class="label label-vyuceni">Učební</span></td>
+                    <td><strong>Elektrikář silnoproud (Přípojky a rozvody NN)</strong></td>
+                    <td class="time-info">3 roky</td>
+                    <td>Intenzivní řemeslný výcvik zaměřený na domovní i průmyslové kabelové sítě a montáž elektrických rozvoden.</td>
+                </tr>
+                <tr>
+                    <td><span class="label label-vyuceni">Učební</span></td>
+                    <td><strong>Elektrikář silnoproud (Fotovoltaika a energetika)</strong></td>
+                    <td class="time-info">3 roky</td>
+                    <td>Progresivní obor zaměřený na zelenou energii, zapojování solárních elektráren a distribuci elektrického proudu.</td>
+                </tr>
+                <tr>
+                    <td><span class="label label-vyuceni">Učební</span></td>
+                    <td><strong>Elektromechanik pro zařízení a přístroje</strong></td>
+                    <td class="time-info">3 roky</td>
+                    <td>Tříletý obor, kde se studenti učí diagnostikovat, opravovat a sestavovat složitá elektronická zařízení.</td>
+                </tr>
+
+                <tr>
+                    <td><span class="label label-nastavba">Nástavba</span></td>
+                    <td><strong>Provozní elektrotechnika</strong></td>
+                    <td class="time-info">2 roky</td>
+                    <td>Denní nástavba pro řemeslníky s výučním listem z elektra, kteří si chtějí doplnit plnohodnotné maturitní vzdělání.</td>
+                </tr>
+
+                <tr>
+                    <td><span class="label label-dalkove">Dálkové</span></td>
+                    <td><strong>Elektrikář silnoproud (zkrácené)</strong></td>
+                    <td class="time-info">2 roky</td>
+                    <td>Flexibilní večerní studium určené dospělým zájemcům s maturitou či výučním listem, kteří potřebují novou elektrotechnickou kvalifikaci.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>
